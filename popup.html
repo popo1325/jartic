@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 12px/1.4 sans-serif; margin: 12px; width: 320px; }
+      h1 { font-size: 14px; margin: 0 0 10px; }
+      .row { margin: 8px 0; }
+      input[type="text"] { width: 100%; box-sizing: border-box; padding: 6px; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+      label { display:flex; gap:8px; align-items:center; border:1px solid rgba(0,0,0,.1); padding:6px; border-radius:10px; }
+      button { padding: 8px 10px; width: 100%; }
+      small { color:#666; display:block; margin-top:8px; }
+      .muted { color:#666; }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="muted">表示する種別</div>
+      <div class="grid" id="kinds"></div>
+    </div>
+
+    <div class="row">
+      <button id="save">保存</button>
+      <small>Google Maps のタブをリロードすると反映が早いです。</small>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
